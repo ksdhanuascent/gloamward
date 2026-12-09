@@ -1,0 +1,26 @@
+{
+  "name": "@gloamward/mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Local Model Context Protocol server and WebSocket telemetry bridge for Gloamward",
+  "bin": {
+    "gloamward-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "demo": "node dist/demo.js",
+    "install-native-host": "node dist/install-native-host.js",
+    "test": "node --test dist/test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "ws": "^8.18.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/ws": "^8.5.14"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@gloamward/extension",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cross-browser Manifest V3 extension for Chrome & Edge — Watch context before it disappears.",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/extension.test.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.312",
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.0.0"
+  }
+}
